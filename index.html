@@ -8,8 +8,50 @@
   <meta name="description" content="Keyu Zhu (朱柯宇), incoming PhD student at Shanghai Jiao Tong University and B.Eng. student in Computer Science at SUSTech.">
   <meta name="google-site-verification" content="KIYqb5cv6i7T6Eew-R6WvpS6TDI8xFtK9RqwvYF4V7I">
   <link rel="canonical" href="https://keyuzhu19.github.io/">
+  <link rel="preload" href="assets/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Slideqiuhong-name.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Lato";
+      src: url("assets/fonts/Lato-Regular.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Lato";
+      src: url("assets/fonts/Lato-Bold.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Lato";
+      src: url("assets/fonts/Lato-Italic.woff2") format("woff2");
+      font-style: italic;
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Lato";
+      src: url("assets/fonts/Lato-BoldItalic.woff2") format("woff2");
+      font-style: italic;
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Inter";
+      src: url("assets/fonts/Inter-Variable.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 300 900;
+      font-display: swap;
+    }
+
     @font-face {
       font-family: "Slide Qiuhong";
       src: url("assets/fonts/Slideqiuhong-name.woff2") format("woff2");
@@ -27,7 +69,7 @@
       margin: 0;
       color: var(--ink);
       background: #fff;
-      font: 1em / 1.5 Asap, Roboto, sans-serif;
+      font: 1em / 1.5 "Lato", Arial, sans-serif;
     }
 
     a { color: var(--link); text-decoration: none; }
@@ -42,7 +84,7 @@
       gap: 2rem;
     }
 
-    h1 { margin: 0; font-size: 2.4em; font-weight: 500; line-height: 3; }
+    h1 { margin: 0; font-family: "Inter", Arial, sans-serif; font-size: 2.4em; font-weight: 400; line-height: 3; }
     .chinese-name {
       display: inline-block;
       margin-left: .22em;
@@ -50,6 +92,19 @@
     }
 
     .bio p { margin: 0 0 1.5em; }
+    .affiliation { white-space: nowrap; }
+    .affiliation-logo {
+      display: inline-block;
+      width: auto;
+      height: 1.1em;
+      margin-right: .25em;
+      vertical-align: -.15em;
+    }
+    .affiliation-logo--unicom {
+      width: 1.3em;
+      object-fit: cover;
+      object-position: left center;
+    }
     .contact { display: flex; flex-wrap: wrap; gap: .45rem 1.6rem; }
     .portrait { display: block; width: 100%; height: auto; border-radius: 15px; filter: brightness(1.03) contrast(0.97) saturate(0.9); }
 
@@ -59,7 +114,7 @@
       padding: 0;
       color: var(--muted);
       background: transparent;
-      font: 1.6em / 2.4 Arial, sans-serif;
+      font: 1.6em / 2.4 "Lato", Arial, sans-serif;
       cursor: pointer;
     }
     .tab:hover, .tab[aria-selected="true"] { color: var(--ink); }
@@ -138,10 +193,8 @@
     <header class="intro">
       <div class="bio">
         <h1>Keyu Zhu <span class="chinese-name" lang="zh-Hans">朱柯宇</span></h1>
-        <p>I am currently an incoming PhD student at the <a href="https://soai.sjtu.edu.cn/cn/article/xyjj">School of Artificial Intelligence</a>, <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>.</p>
-        <p>I am an undergraduate student in Computer Science at <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a>, where I work closely with <a href="https://faculty.sustech.edu.cn/fengzheng/?lang=en">Prof. Feng Zheng</a> and <a href="https://homepage.hit.edu.cn/yangjinyu">Prof. Jinyu Yang</a>. I also spent time visiting <a href="https://www.ucdavis.edu/">UC Davis</a>, working with <a href="https://faculty.engineering.ucdavis.edu/jzhang/">Prof. Junshan Zhang</a>.</p>
-        <p>I previously interned at <a href="https://www.spatialtemporal.ai/home">Spatialtemporal AI</a> and <a href="https://www.chinaunicom.com/">China Unicom</a>.</p>
-        <p>My long-term goal is to build <strong>agentic robots</strong> that integrate <strong>foundation models</strong> with <strong>efficient, adaptive control</strong> in real time.</p>
+        <p>I am an incoming PhD student at the <a href="https://soai.sjtu.edu.cn/cn/article/xyjj">School of Artificial Intelligence</a>, <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>. I am currently an undergraduate student in Computer Science at <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a>, advised by <a href="https://faculty.sustech.edu.cn/fengzheng/?lang=en">Prof. Feng Zheng</a>.</p>
+        <p><strong>Always happy to collaborate and exchange ideas!</strong> I previously interned at <a class="affiliation" href="https://www.spatialtemporal.ai/home"><img class="affiliation-logo" src="assets/images/logos/spatialtemporal-ai.png" width="205" height="205" alt="" aria-hidden="true">Spatialtemporal AI</a> and <a class="affiliation" href="https://www.chinaunicom.com/"><img class="affiliation-logo affiliation-logo--unicom" src="assets/images/logos/china-unicom.png" width="2170" height="725" alt="" aria-hidden="true">China Unicom</a>. I was also a visiting student at <a href="https://www.ucdavis.edu/">UC Davis</a>, working with <a href="https://faculty.engineering.ucdavis.edu/jzhang/">Prof. Junshan Zhang</a>.</p>
         <nav class="contact" aria-label="Contact and profiles">
           <a href="mailto:zhuky2023@mail.sustech.edu.cn">Email</a>
           <a href="https://scholar.google.com/citations?user=jNpZ_U0AAAAJ&amp;hl=en">Scholar</a>
@@ -149,7 +202,7 @@
           <a href="https://www.linkedin.com/in/keyu-zhu-7237433b2/">LinkedIn</a>
           <a href="https://x.com/KeyuZhu19">Twitter</a>
           <a href="blog/">Blog</a>
-          <a href="https://www.xiaohongshu.com/user/profile/6753e2a1000000000800967c" lang="zh-Hans">小红书</a>
+          <a href="https://www.xiaohongshu.com/user/profile/6753e2a1000000000800967c">Rednote</a>
         </nav>
       </div>
       <img class="portrait" src="assets/images/photos/portrait.jpg" alt="Keyu Zhu">
